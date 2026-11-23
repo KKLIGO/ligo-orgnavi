@@ -61,7 +61,7 @@
           '</div><h3>' + esc(j.title) + '</h3><p class="co">' + esc(j.company) + '</p><dl><dt>年収</dt><dd><b>' + range +
           '</b>万円</dd><dt>勤務地</dt><dd>' + esc(j.location) + '</dd></dl><span class="more">詳細を見る ›</span></a>';
       }).join('');
-      fill('[data-cms="jobs"]', html);
+      if (fill('[data-cms="jobs"]', html) && html) { var jn = document.querySelector('[data-cms="jobs-note"]'); if (jn) jn.style.display = 'none'; }
       var on = document.querySelector('.tabs button.on');
       if (on && on.dataset.t !== 'all') on.click();
     }));
