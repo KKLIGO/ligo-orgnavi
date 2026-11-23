@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>お問い合わせ｜ハイメリット エグゼクティブ</title>
-<meta name="description" content="ハイメリット株式会社へのお問い合わせ。採用のご相談・転職のご相談はこちら。">
+<title>無料キャリア相談・お問い合わせ｜ハイメリット エグゼクティブ</title>
+<meta name="description" content="ハイメリット株式会社への無料キャリア相談・採用のご相談はこちら。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Roboto:wght@500;700;900&display=swap" rel="stylesheet">
@@ -22,33 +22,34 @@
       <a href="contact.html" class="on">お問い合わせ</a>
     </nav>
     <div class="h-btns">
-      <a class="btn btn-out" href="#">ログイン</a>
-      <a class="btn btn-main" href="index.html#register">会員登録<span class="free">無料</span></a>
+      <a class="h-link" href="client.html">採用企業の方へ</a>
+      <a class="btn btn-main" href="contact.html#candidate">無料キャリア相談</a>
     </div>
     <button class="menu" aria-label="メニュー"><i></i><i></i><i></i></button>
   </div>
 </header>
-<section class="phero"><div class="wrap"><div class="en">CONTACT</div><h1>お問い合わせ</h1></div></section>
+<section class="phero"><div class="wrap"><div class="en">CONTACT</div><h1>無料キャリア相談・お問い合わせ</h1></div></section>
 <div class="wrap crumb"><a href="index.html">TOP</a><span>›</span>お問い合わせ</div>
 
 <section class="sec"><div class="wrap">
-  <div class="h2s c"><div class="en">CONTACT</div><h2>お問い合わせ</h2><p>内容を確認のうえ、担当者よりご連絡します。</p></div>
-  <div class="ctabs" role="tablist"><button data-t="client" class="on">採用をご検討の企業様</button><button data-t="candidate">転職をご検討の方</button></div>
-  <form class="cform client" id="cform">
-    <div class="row only client"><label>会社名<span class="rq">必須</span></label><input name="company" data-req="client"></div>
-    <div class="row only client"><label>部署・役職</label><input name="dept"></div>
-    <div class="row"><label>お名前<span class="rq">必須</span></label><input name="name" required></div>
-    <div class="row"><label>メールアドレス<span class="rq">必須</span></label><input type="email" name="email" required></div>
-    <div class="row"><label>電話番号</label><input type="tel" name="tel"></div>
-    <div class="row only client"><label>ご相談内容<span class="rq">必須</span></label><select name="topic_c"><option>採用のご相談</option><option>非公開でのポジション募集</option><option>料金・契約について</option><option>その他</option></select></div>
-    <div class="row only candidate"><label>現在の年収</label><select name="income"><option value="">選択してください</option><option>1,000万円未満</option><option>1,000〜1,500万円</option><option>1,500〜2,000万円</option><option>2,000万円以上</option></select></div>
-    <div class="row only candidate"><label>ご相談内容<span class="rq">必須</span></label><select name="topic_p"><option>転職のご相談</option><option>会員登録について</option><option>その他</option></select></div>
-    <div class="row"><label>お問い合わせ内容</label><textarea name="body" placeholder="採用の背景、求める人物像、時期など、わかる範囲でご記入ください"></textarea></div>
+  <div class="h2s c"><div class="en">CONTACT</div><h2>無料キャリア相談・お問い合わせ</h2><p>内容を確認のうえ、担当者よりご連絡します。ご相談は無料です。</p></div>
+  <div class="ctabs" role="tablist"><button type="button" data-t="candidate" class="on">無料キャリア相談（転職をご検討の方）</button><button type="button" data-t="client">採用をご検討の企業様</button></div>
+  <form class="cform candidate" id="cform" novalidate>
+    <div class="row only client"><label for="f-company">会社名<span class="rq">必須</span></label><input id="f-company" name="company"></div>
+    <div class="row only client"><label for="f-dept">部署・役職</label><input id="f-dept" name="dept"></div>
+    <div class="row"><label for="f-name">お名前<span class="rq">必須</span></label><input id="f-name" name="name" autocomplete="name"></div>
+    <div class="row"><label for="f-email">メールアドレス<span class="rq">必須</span></label><input id="f-email" type="email" name="email" autocomplete="email"></div>
+    <div class="row"><label for="f-tel">電話番号</label><input id="f-tel" type="tel" name="tel" autocomplete="tel"></div>
+    <div class="row only candidate"><label for="f-current">現在の会社・役職</label><input id="f-current" name="current" placeholder="例：〇〇株式会社 経営企画部長"></div>
+    <div class="row only candidate"><label for="f-income">現在の年収</label><select id="f-income" name="income"><option value="">選択してください</option><option>1,000〜1,200万円</option><option>1,200〜1,500万円</option><option>1,500〜2,000万円</option><option>2,000〜3,000万円</option><option>3,000万円以上</option></select></div>
+    <div class="row only candidate"><label for="f-topic-p">ご相談内容<span class="rq">必須</span></label><select id="f-topic-p" name="topic_p"><option>転職の相談</option><option>情報収集・市場価値の確認</option><option>求人について知りたい</option><option>その他</option></select></div>
+    <div class="row only client"><label for="f-topic-c">ご相談内容<span class="rq">必須</span></label><select id="f-topic-c" name="topic_c"><option>採用のご相談</option><option>非公開でのポジション募集</option><option>料金・契約について</option><option>その他</option></select></div>
+    <div class="row"><label for="f-body">ご相談・お問い合わせ内容</label><textarea id="f-body" name="body" placeholder="ご希望の職種・時期など、わかる範囲でご記入ください"></textarea></div>
     <p class="agree"><label style="font-weight:500;color:var(--text)"><input type="checkbox" id="agree" style="width:auto;margin-right:6px">「<a href="privacy.html">個人情報保護方針</a>」に同意する</label></p>
-    <p class="err" id="err" style="text-align:center;color:#D2462F;font-size:13px;margin-bottom:12px;display:none"></p>
-    <div class="send"><button class="btn btn-main" type="submit">送信する</button></div>
+    <p class="err" id="err" role="alert" style="text-align:center;color:#D2462F;font-size:13px;margin-bottom:12px;display:none"></p>
+    <div class="send"><button class="btn btn-main" type="submit" id="sendbtn">送信する</button></div>
   </form>
-  <div class="done" id="done"><h3>お問い合わせを受け付けました</h3><p>※ このページはデモのため、実際には送信されていません。</p></div>
+  <div class="done" id="done"><h3>お申し込みを受け付けました</h3><p>担当者より、ご入力のメールアドレスまたはお電話にご連絡します。</p></div>
   <p class="ctel">お電話でのお問い合わせ<b>03-5572-0488</b></p>
 </div></section>
 
@@ -62,11 +63,12 @@
       </div>
       <div><h4>求人を探す</h4><ul><li><a href="index.html#jobs">経営者・CxO</a></li><li><a href="index.html#jobs">経営企画・事業企画</a></li><li><a href="index.html#jobs">コンサルタント</a></li><li><a href="index.html#jobs">PE・投資銀行</a></li></ul></div>
       <div><h4>サービス</h4><ul><li><a href="index.html#features">サービスの特長</a></li><li><a href="index.html#scout">スカウトの仕組み</a></li><li><a href="index.html#voices">転職成功者の声</a></li><li><a href="index.html#faq">よくある質問</a></li></ul></div>
-      <div><h4>会社情報</h4><ul><li><a href="company.html">運営会社</a></li><li><a href="client.html">採用企業の方へ</a></li><li><a href="privacy.html">個人情報保護方針</a></li><li><a href="contact.html">お問い合わせ</a></li></ul></div>
+      <div><h4>会社情報</h4><ul><li><a href="company.html">運営会社</a></li><li><a href="client.html">採用企業の方へ</a></li><li><a href="news.html">お知らせ</a></li><li><a href="privacy.html">個人情報保護方針</a></li><li><a href="contact.html">お問い合わせ</a></li></ul></div>
     </div>
     <div class="copy"><span>有料職業紹介事業 20-ユ-300212 ／ 労働者派遣事業 派20-300389</span><span>© ハイメリット株式会社</span></div>
   </div>
 </footer>
+<script src="assets/form-config.js"></script>
 <script>
 (function(){
   var form=document.getElementById('cform');
@@ -75,7 +77,8 @@
     form.className='cform '+t;
   }
   document.querySelectorAll('.ctabs button').forEach(function(b){b.addEventListener('click',function(){setTab(b.dataset.t)})});
-  if(location.hash==='#candidate')setTab('candidate');
+  if(location.hash==='#client')setTab('client');
+  try{var inc=sessionStorage.getItem('hm_income');if(inc){form.income.value=inc;sessionStorage.removeItem('hm_income')}}catch(e){}
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var err=document.getElementById('err'),msg='';
@@ -85,11 +88,34 @@
     else if(!form.email.value.trim()||!form.email.checkValidity())msg='メールアドレスを正しく入力してください。';
     else if(!document.getElementById('agree').checked)msg='個人情報保護方針への同意が必要です。';
     if(msg){err.textContent=msg;err.style.display='block';return}
-    form.style.display='none';document.querySelector('.ctabs').style.display='none';
-    document.getElementById('done').style.display='block';
-    window.scrollTo({top:0,behavior:'smooth'});
+    err.style.display='none';
+    var data=isClient?{
+      '種別':'採用のご相談（企業様）','会社名':form.company.value,'部署・役職':form.dept.value,'お名前':form.name.value,
+      'メールアドレス':form.email.value,'電話番号':form.tel.value,'ご相談内容':form.topic_c.value,'内容':form.body.value
+    }:{
+      '種別':'無料キャリア相談','お名前':form.name.value,'メールアドレス':form.email.value,'電話番号':form.tel.value,
+      '現在の会社・役職':form.current.value,'現在の年収':form.income.value,'ご相談内容':form.topic_p.value,'内容':form.body.value
+    };
+    data._subject='【ハイメリット】'+data['種別']+'：'+form.name.value+' 様';
+    data._replyto=form.email.value;
+    data._template='table';
+    var btn=document.getElementById('sendbtn');btn.disabled=true;btn.textContent='送信中…';
+    var cfg=window.HM_FORM||{};
+    if(!cfg.endpoint){err.textContent='送信先が設定されていません。お手数ですがお電話でご連絡ください。';err.style.display='block';btn.disabled=false;btn.textContent='送信する';return}
+    fetch(cfg.endpoint,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)!=='true')throw new Error(j.message||r.status)})})
+      .then(function(){
+        form.style.display='none';document.querySelector('.ctabs').style.display='none';
+        document.getElementById('done').style.display='block';window.scrollTo({top:0,behavior:'smooth'});
+      })
+      .catch(function(){
+        err.textContent='送信できませんでした。時間をおいて再度お試しいただくか、お電話でご連絡ください。';err.style.display='block';
+        btn.disabled=false;btn.textContent='送信する';
+      });
   });
 })();
 </script>
+<script src="assets/cms-config.js"></script>
+<script src="assets/cms.js"></script>
 </body>
 </html>

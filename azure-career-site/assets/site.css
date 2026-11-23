@@ -348,3 +348,31 @@ footer .addr{margin-top:14px;font-size:12px;line-height:1.8;color:#B7C4D2}
   .cform label{padding-top:0}
   .secret{flex-direction:column;align-items:flex-start;padding:24px}
 }
+
+.job-detail{max-width:880px;margin:0 auto}
+.job-detail .lbls{display:flex;gap:6px;margin-bottom:10px}
+.job-detail h2{font-size:clamp(22px,2.6vw,30px);font-weight:900;color:var(--navy);line-height:1.5}
+.job-detail .co{color:var(--sub);margin-top:6px}
+.job-meta{margin:24px 0;border-top:2px solid var(--navy);width:100%;border-collapse:collapse;background:#fff}
+.job-meta th,.job-meta td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--border);font-size:15px}
+.job-meta th{width:160px;background:var(--gray);color:var(--navy)}
+.job-body{font-size:15px;line-height:2}
+.job-cta{margin-top:40px;text-align:center}
+.job-cta .btn{padding:16px 40px;font-size:16px}
+
+/* ===== news (CMS) ===== */
+.news{border-top:1px solid var(--border);max-width:880px;margin:0 auto}
+.news-row{display:flex;gap:16px;align-items:center;padding:18px 6px;border-bottom:1px solid var(--border);color:var(--text)}
+.news-row:hover .news-ttl{color:var(--primary-dark)}
+.news-row time,.news-detail time{font-family:Roboto;color:var(--sub);font-size:14px;flex:none}
+.news-cat{font-size:11px;font-weight:700;color:var(--primary-dark);background:var(--primary-light);padding:2px 8px;border-radius:2px;flex:none}
+.news-ttl{font-weight:700;font-size:15px}
+.news-empty{padding:24px 6px;color:var(--sub);margin:0}
+.news-detail{max-width:860px;margin:0 auto}
+.news-detail .news-cat{margin-left:12px}
+.news-detail h2{font-size:clamp(22px,2.6vw,28px);font-weight:900;color:var(--navy);line-height:1.5;margin:12px 0 28px;padding-bottom:20px;border-bottom:1px solid var(--border)}
+.news-body{font-size:15px;line-height:2}
+.news-body img{max-width:100%;height:auto}
+.news-body h2,.news-body h3{color:var(--navy);margin:28px 0 10px}
+.news-back{margin-top:40px}.news-back a{color:var(--primary-dark);font-weight:700}
+@media (max-width:600px){.news-row{flex-wrap:wrap;gap:6px 12px}.news-ttl{flex-basis:100%}}
