@@ -79,6 +79,7 @@
   document.querySelectorAll('.ctabs button').forEach(function(b){b.addEventListener('click',function(){setTab(b.dataset.t)})});
   if(location.hash==='#client')setTab('client');
   try{var inc=sessionStorage.getItem('hm_income');if(inc){form.income.value=inc;sessionStorage.removeItem('hm_income')}}catch(e){}
+  try{var jb=sessionStorage.getItem('hm_job');if(jb){form.topic_p.value='求人について知りたい';form.body.value='応募・相談したい求人：'+jb+'\n';sessionStorage.removeItem('hm_job')}}catch(e){}
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var err=document.getElementById('err'),msg='';

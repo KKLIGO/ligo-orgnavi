@@ -254,6 +254,7 @@ footer .addr{margin-top:14px;font-size:12px;line-height:1.8;color:#B7C4D2}
 .news-back{margin-top:40px}.news-back a{color:var(--primary-dark);font-weight:700}
 @media (max-width:600px){.news-row{flex-wrap:wrap;gap:6px 12px}.news-ttl{flex-basis:100%}}
 .todo{display:inline-block;background:#FFE58A;color:#5C4300;font-size:11px;font-weight:700;padding:1px 7px;border-radius:2px;margin-left:8px;vertical-align:middle;white-space:nowrap}
+.lbl.sub{background:#fff;color:var(--primary-dark);border:1px solid var(--primary-light)}
 </style>
 </head>
 <body>
@@ -360,15 +361,14 @@ footer .addr{margin-top:14px;font-size:12px;line-height:1.8;color:#B7C4D2}
   <div class="wrap">
     <div class="ttl">
       <small>求人を探す</small>
-      <h2>年収帯から求人を探す</h2>
+      <h2>募集中の求人</h2>
       <p>掲載しているのは一部です。無料キャリア相談で、非公開求人もご紹介します。</p>
       <p class="stats-note" data-cms="jobs-note" style="margin-top:6px">※掲載中の求人・件数はサンプルです。<span class="todo">要変更</span></p>
     </div>
     <div class="tabs" role="tablist">
       <button class="on" data-t="all">すべて</button>
-      <button data-t="1500">1,500万円〜</button>
-      <button data-t="2000">2,000万円〜</button>
-      <button data-t="3000">3,000万円〜</button>
+      <button data-t="正社員">正社員</button>
+      <button data-t="アルバイト・パート">アルバイト・パート</button>
     </div>
     <div class="jobs" data-cms="jobs">
       <a class="job" href="contact.html#candidate" data-min="1800"><div class="lbls"><span class="lbl">戦略コンサル</span><span class="lbl hide">非公開</span></div><h3>マネージャー／シニアマネージャー（全社変革・成長戦略）</h3><p class="co">外資系戦略コンサルティングファーム</p><dl><dt>年収</dt><dd><b>1,800〜2,800</b>万円</dd><dt>勤務地</dt><dd>東京都港区</dd></dl><span class="more">詳細を見る ›</span></a>
@@ -500,9 +500,11 @@ footer .addr{margin-top:14px;font-size:12px;line-height:1.8;color:#B7C4D2}
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));
   const t=b.dataset.t;
-  document.querySelectorAll('.job').forEach(j=>{j.style.display=(t==='all'||+j.dataset.min>=+t)?'':'none'});
+  document.querySelectorAll('.job').forEach(j=>{j.style.display=(t==='all'||j.dataset.type===t)?'':'none'});
 }));
 </script>
+<script src="assets/jobs-data.js"></script>
+<script src="assets/jobs.js"></script>
 <script src="assets/cms-config.js"></script>
 <script src="assets/cms.js"></script>
 </body>

@@ -55,7 +55,7 @@
       var html = (d.contents || []).map(function (j) {
         var href = j.link ? esc(j.link) : 'job.html?id=' + encodeURIComponent(j.id);
         var range = yen(j.salaryMin) + (j.salaryMax ? '〜' + yen(j.salaryMax) : '〜');
-        return '<a class="job" href="' + href + '" data-min="' + esc(j.salaryMin || 0) + '"><div class="lbls">' +
+        return '<a class="job" href="' + href + '" data-min="' + esc(j.salaryMin || 0) + '" data-type="' + esc(sel(j.employmentType) || '') + '"><div class="lbls">' +
           (j.category ? '<span class="lbl">' + esc(j.category) + '</span>' : '') +
           (j.confidential ? '<span class="lbl hide">非公開</span>' : '') +
           '</div><h3>' + esc(j.title) + '</h3><p class="co">' + esc(j.company) + '</p><dl><dt>年収</dt><dd><b>' + range +
@@ -160,7 +160,7 @@
     var el = document.querySelector('[data-cms="job-detail"]');
     if (!el) return;
     var id = new URLSearchParams(location.search).get('id');
-    if (!id) return;
+    if (!id || el.getAttribute('data-static')) return;
     return safe(get('jobs/' + encodeURIComponent(id)).then(function (j) {
       var range = yen(j.salaryMin) + (j.salaryMax ? '〜' + yen(j.salaryMax) : '〜') + '万円';
       var emp = sel(j.employmentType) || '';
